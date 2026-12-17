@@ -1,5 +1,9 @@
 {
   "version": "1.0.0",
-  "critical": false,
-  "changelog": ["Første udgivelse"]
+  "changelog": [
+    "Første udgave: hvidvask sorte penge i vaskerier med rigtige vaskemaskiner",
+    "Maskinerne kører i rigtig tid og overlever server-genstart",
+    "Fradrag efter beløb og omdømme, daglig grænse, politi-alarm og maskinnedbrud",
+    "Valgfri erhvervsejede vaskerier og bande-vask"
+  ]
 }
